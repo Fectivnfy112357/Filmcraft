@@ -1,0 +1,7 @@
+interface:
+  display_name: "视频创作"
+  short_description: "用产品动作、流畅运镜和空间接续制作宣传片"
+  default_prompt: "使用 $filmcraft-video，按我的目标设计故事、产品动作与镜头轨迹；制作时先验证代表性运动样片，再完成成片和独立审查。"
+  brand_color: "#F56811"
+policy:
+  allow_implicit_invocation: true

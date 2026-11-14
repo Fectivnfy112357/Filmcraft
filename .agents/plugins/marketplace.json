@@ -1,0 +1,12 @@
+{
+  "name": "filmcraft",
+  "interface": {"displayName": "Filmcraft 影片工坊"},
+  "plugins": [
+    {
+      "name": "filmcraft",
+      "source": {"source": "local", "path": "./plugins/filmcraft"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_USE"},
+      "category": "Creativity"
+    }
+  ]
+}

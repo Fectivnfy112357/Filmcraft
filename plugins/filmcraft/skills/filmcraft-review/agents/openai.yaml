@@ -1,0 +1,7 @@
+interface:
+  display_name: "成片审查"
+  short_description: "先审产品动作、运镜与接续，再查画面和技术交付"
+  default_prompt: "使用 $filmcraft-review，先检查镜头设计 M1–M5，再查可读性与音画技术，按时间点给出证据并分别报告通过、不通过和未验证。"
+  brand_color: "#F56811"
+policy:
+  allow_implicit_invocation: true
