@@ -1,6 +1,6 @@
 # Third-party resources
 
-This repository preserves the complete dependency resource snapshot from the Filmcraft 0.1.1 distribution, including its original audio, templates, screenshots, examples and documentation. Vendored files remain byte-for-byte unchanged. Their individual licenses and attribution records continue to apply; the root MIT license does not relicense third-party resources.
+This repository preserves the complete dependency resource snapshot from the Filmcraft 0.1.1 distribution under `external-skills/`. Filmcraft 0.1.6 bundles those resources under `plugins/filmcraft/skills/`. See the [package notices](plugins/filmcraft/THIRD_PARTY_NOTICES.md) for the workbench packaging adjustment. Each resource retains its original license and attribution.
 
 ## Video Shotcraft
 

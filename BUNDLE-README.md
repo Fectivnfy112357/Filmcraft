@@ -1,24 +1,9 @@
-# Filmcraft 0.1.1 与外部技能资源
+# Filmcraft 0.1.6 插件包
 
-## 安装对象
+选择 [filmcraft-0.1.6.zip](plugin-packages/filmcraft-0.1.6.zip) 导入插件，或从 [插件源码](plugins/filmcraft/) 使用。两种入口均包含 Filmcraft 四个工作流和 MotionHarness、Video Shotcraft 两项配套技能。
 
-导入插件时选择内层 `plugin-packages/filmcraft-0.1.1.zip`。
-`plugins/filmcraft/` 是同一插件的展开源码，不要将整个综合资源 ZIP 当作单个插件上传。
-将 `external-skills/motionharness/` 和 `external-skills/video-shotcraft/` 安装到你明确选择的宿主技能目录，或将环境变量 `FILMCRAFT_SKILL_ROOTS` 指向解压后的 `external-skills` 绝对路径。
+使用 `filmcraft-product-film` 设计或重剪产品宣传片。先选观众要亲眼看到的产品变化，再用短试片对照取景和切点。有参考片时，和当前试片放在同一轮审看中。使用 `filmcraft-video` 制作成片，按任务调用 `filmcraft-audio` 与 `filmcraft-review`。
 
-## 0.1.1 的制作流程
+制作环境需提供 Python 3、MotionHarness CLI（`mh`）、FFmpeg 和 ffprobe。使用 Remotion 模板或工作台时，另按对应工程安装 Node.js 依赖。当前运行时说明可通过 `mh skill` 查看。
 
-完整产品片分别设计元素动作、取景轨迹、产品状态变化和镜间接续；制作前研究准确镜头卡/demo，自创路线同样给具体轨迹。
-新片或结构/运镜重做先验证代表性产品运动样片，再扩展整片。自主模式自行检查并继续，只设计任务不渲染。
-审查先检查 M1–M5，再查字号、音效与文件属性；镜头设计和技术交付分开结论。重复图文换页主导产品段落时镜头设计不通过，缺少实际动态观察时流畅度未验证。
-允许必要的读图、品牌停留和固定机位；不以持续漂移、微缩放、全片斜拍或装饰性反射代替镜头表达。
-
-## 依赖与来源
-
-仅 Filmcraft 更新到 0.1.1；外部技能及 MotionHarness 官方指南完整沿用 2026-11-13 综合资源包中经校验的同一快照，本次没有升级第三方技能。
-保留其原有 LICENSE、来源与素材 attribution，实际使用遵循对应说明。运行时以当前 `mh skill` 文档为准。
-需要单独安装 Python 3、MotionHarness CLI（mh）、FFmpeg/ffprobe，以及所用模板或工作台的项目依赖；本包不是完整离线运行时。
-依赖预检示例：`python3 plugins/filmcraft/skills/filmcraft-video/scripts/discover_dependencies.py --skill-root /绝对路径/external-skills --require-render --require-shotcraft`。
-
-保留了技能文档、镜头卡、Gallery、示例/模板/工作台源码和原始配套素材；不包含 node_modules、机器生成索引、工作台用户项目、个人录屏、日志、缓存或账户凭证。
-逐文件 SHA-256 与来源见 MANIFEST.json。本资源快照不代表跨机器安装或新成片质量已完成验收。
+从仓库执行 `python3 scripts/verify_bundle.py` 可检查 ZIP、源码、技能入口与文件哈希。0.1.1 时代的原始来源记录见 [DISTRIBUTION-MANIFEST.json](DISTRIBUTION-MANIFEST.json)，素材署名与许可见 [第三方资源说明](THIRD_PARTY_NOTICES.md)。

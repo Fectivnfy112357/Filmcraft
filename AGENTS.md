@@ -1,8 +1,8 @@
 # Filmcraft repository guide
 
-Use `plugins/filmcraft/skills/filmcraft-video/SKILL.md` for video creation, `filmcraft-audio/SKILL.md` for audio-only work, and `filmcraft-review/SKILL.md` for independent review.
+In `plugins/filmcraft/skills/`, use `filmcraft-video/SKILL.md` for video creation, `filmcraft-product-film/SKILL.md` for product films, `filmcraft-audio/SKILL.md` for audio-only work, and `filmcraft-review/SKILL.md` for independent review.
 
-The exact bundled dependency roots are `external-skills/motionharness` and `external-skills/video-shotcraft`. Read their applicable instructions and referenced resources. When invoking the dependency discovery helper, pass the absolute `external-skills` directory with `--skill-root` so a different installed version does not silently win.
+Read the bundled dependencies under `plugins/filmcraft/skills/motionharness` and `plugins/filmcraft/skills/video-shotcraft`. The dependency discovery helper resolves those paths from the current package. The separate `external-skills/` tree preserves the historical dependency snapshot.
 
 Read current MotionHarness runtime documentation through `mh skill`. The reference snapshot in this repository is historical documentation, not a substitute for the installed runtime's contract.
 
